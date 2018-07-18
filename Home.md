@@ -7,3 +7,6 @@
 ```
 |![green](https://placehold.it/40x30/green/000000?text=POST)| api/getpricehistory |
 :----------------------------------------------------------:|:--------------------:
+
+
+[logo]: (https://placehold.it/40x30/green/000000?text=POST)
