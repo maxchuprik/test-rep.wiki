@@ -24,30 +24,30 @@ this will be highlighted in green
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| PriceHistory |
 :----------------------------------------------------------:|:-------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| auth/singin |
+|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth/singin |
 :----------------------------------------------------------:|:------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| auth/signup |
+|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth/signup |
 :----------------------------------------------------------:|:------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| auth/vk |
+|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth/vk |
 :----------------------------------------------------------:|:--------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| auth/od |
+|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth/od |
 :----------------------------------------------------------:|:--------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| auth/fb |
+|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth/fb |
 :----------------------------------------------------------:|:--------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| auth/google |
+|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth/google |
 :----------------------------------------------------------:|:------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=PUT)| Currency |
+|![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Currency |
 :---------------------------------------------------------:|:---------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=PUT)| PushNotification |
+|![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| PushNotification |
 :---------------------------------------------------------:|:-----------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=PUT)| EmailNotification |
+|![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| EmailNotification |
 :---------------------------------------------------------:|:------------------:
 ---
