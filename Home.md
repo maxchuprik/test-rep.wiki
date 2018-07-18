@@ -12,17 +12,17 @@ this will be highlighted in green
 |![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:------------:
 ---
+|![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)| Favorite |
+:----------------------------------------------------------:|:--------:
+---
+|![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Favorite |
+:----------------------------------------------------------:|:--------:
+---
+|![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Favorite |
+:----------------------------------------------------------:|:-----------:
+---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| PriceHistory |
 :----------------------------------------------------------:|:-------------:
----
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/addFavorite |
-:----------------------------------------------------------:|:----------------:
----
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/getFavorite |
-:----------------------------------------------------------:|:----------------:
----
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/removeFavorite |
-:----------------------------------------------------------:|:-------------------:
 ---
 |![green](https://placehold.it/40x30/green/000000?text=POST)| auth/(vk,od,fb,google) |
 :----------------------------------------------------------:|:-----------------------:
