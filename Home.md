@@ -2,7 +2,7 @@
 + this will be highlighted in green
 - this will be highlighted in red
 ```
-|![green](https://placehold.it/40x30/2328e8/white?text=POST)| getpricehistory |
+|![green](https://placehold.it/40x30/2328e8/ffffff?text=POST)| getpricehistory |
 :----------------------------------------------------------:|:--------------------:
 ---
 |![green](https://placehold.it/40x30/green/000000?text=POST)| api/addTracking |
