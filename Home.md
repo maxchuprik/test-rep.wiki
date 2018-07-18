@@ -7,7 +7,7 @@
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| getPriceHistory |
 :----------------------------------------------------------:|:--------------------:
 ---
-|![green](https://placehold.it/55x30/0fa54a/ffffff?text=POST)| addTracking |
+|![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)| addTracking |
 :----------------------------------------------------------:|:----------------:
 ---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| getTracking |
