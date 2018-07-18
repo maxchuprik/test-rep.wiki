@@ -3,7 +3,7 @@
 
 
 <dl>
-  <dt>Definition list</dt>
+  <dt color="red">Definition list</dt>
   <dd>Is something people use sometimes.</dd>
 
   <dt>Markdown in HTML</dt>
