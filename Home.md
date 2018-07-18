@@ -3,7 +3,7 @@
 - this will be highlighted in red
 ```
 
-
+![green](https://placehold.it/40x30/green/000000?text=POST)| api/getpricehistory
 |![green](https://placehold.it/40x30/green/000000?text=POST)| api/getpricehistory |
 :----------------------------------------------------------:|:--------------------:
 ---
