@@ -2,7 +2,7 @@
 + this will be highlighted in green
 - this will be highlighted in red
 ```
-<span>123</span>
+<span style="font-size: 20px;">123</span>
 
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| getPriceHistory |
 :----------------------------------------------------------:|:--------------------:
