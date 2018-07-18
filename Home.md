@@ -24,7 +24,7 @@ this will be highlighted in green
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| PriceHistory |
 :----------------------------------------------------------:|:-------------:
 ---
-|![green](https://placehold.it/55x30/c6852b/ffffff?text=PUT)| Currency &nbsp; &nbsp; &nbsp; &nbsp; |
+|![green](https://placehold.it/55x30/c6852b/ffffff?text=PUT)| Currency &nbsp; &nbsp; &nbsp; |
 :---------------------------------------------------------:|:---------:
 ---
 |![green](https://placehold.it/55x30/c6852b/ffffff?text=PUT)| PushNotification |
