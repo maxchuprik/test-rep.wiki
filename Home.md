@@ -2,16 +2,16 @@
 + this will be highlighted in green
 - this will be highlighted in red
 ```
-|![green](https://placehold.it/40x30/2328e8/ffffff?text=POST)| getpricehistory |
+|![green](https://placehold.it/40x30/2328e8/ffffff?text=GET)| getpricehistory |
 :----------------------------------------------------------:|:--------------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/addTracking |
+|![green](https://placehold.it/40x30/green/000000?text=POST)| addTracking |
 :----------------------------------------------------------:|:----------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/getTracking |
+|![green](https://placehold.it/40x30/2328e8/ffffff?text=GET)| getTracking |
 :----------------------------------------------------------:|:----------------:
 ---
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/removeTracking |
+|![green](https://placehold.it/40x30/red/ffffff?text=DELETE)| removeTracking |
 :----------------------------------------------------------:|:-------------------:
 ---
 |![green](https://placehold.it/40x30/green/000000?text=POST)| api/addFavorite |
