@@ -2,7 +2,10 @@
 + this will be highlighted in green
 - this will be highlighted in red
 ```
-|^1![green](https://placehold.it/40x30/green/000000?text=POST)| ^2api/getpricehistory |
+
+^2 Some ^3 text  ^5 and number
+
+|![green](https://placehold.it/40x30/green/000000?text=POST)| api/getpricehistory |
 :----------------------------------------------------------:|:--------------------:
 ---
 |![green](https://placehold.it/40x30/green/000000?text=POST)| api/addTracking |
