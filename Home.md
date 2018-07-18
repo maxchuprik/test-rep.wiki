@@ -4,7 +4,7 @@
 ```
 
 
-|![green](https://placehold.it/40x30/green/000000?text=POST)| api/getpricehistory {width=110px}|
+|![green](https://placehold.it/40x30/green/000000?text=POST)| api/getpricehistory |
 :----------------------------------------------------------:|:--------------------:
 ---
 |![green](https://placehold.it/40x30/green/000000?text=POST)| api/addTracking |
