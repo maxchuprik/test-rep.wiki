@@ -1,4 +1,7 @@
 | Welcome to the test-rep wiki! |
 :-------------------------------:
 
-![#f03c15] `#f03c15`
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
