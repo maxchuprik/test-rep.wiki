@@ -1,5 +1,5 @@
 ---
-|![green](https://placehold.it/55x30/0fa54a/ffffff.gif?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff.gif?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff.gif?text=DELETE)| Tracking |
+|![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
 #### POST метод getTracking
@@ -18,7 +18,7 @@
 ```javascript
 {
     status: 200,
-    data: {
+    data: [{
         {
             active: true,
             client_id: "5b488320e707680011462bbb",
@@ -33,7 +33,7 @@
         },
         {...},
         {...}
-    }
+    }]
 }
 ```
 #### POST метод addTracking
@@ -156,7 +156,8 @@
 ##### body:<br>
 ```javascript
 {
-
+    token: "7fcc5a0aab2a942ca0d44295509d6d8a",
+    currency: "RUB"
 }
 ```
 
@@ -164,9 +165,25 @@
 ```javascript
 {
     status: 200,
-    data: {
-
-    }
+    data: [{
+        {
+	        base_price: "1296.91",
+	        follow: "20.06.2018",
+	        image: "https://ae01.alicdn.com/kf/HTB1v74yPVXXXXbIXXXXq6xXFXXX4/Tangpin-Bamboo.jpg_50x50.jpg",
+	        item_id: 32797263051,
+	        name: "Tangpin Bamboo чаем чайная доска аксессуары кунг-фу столик поднос с чаем",
+	        notExist: false,
+	        prices: [{
+		        price: 1322.87,
+		        datetime: "2018-03-10T15:37:07.780Z"
+	        },
+	        {...},
+	        {...}],
+	        _id: "5b29eb7e1b14f400106020c1"
+        },
+        {...},
+        {...}
+    }]
 }
 ```
 #### Метод addFavorite
