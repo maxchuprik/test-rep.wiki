@@ -3,7 +3,7 @@ this will be highlighted in green
 + this will be highlighted in red
 ```
 ---
-|![green](https://placehold.it/55x30/0fa54a/ffffff.gif?text=ADD)| Tracking &nbsp; &nbsp; &nbsp; &nbsp; |
+|![green](https://placehold.it/55x30/0fa54a/ffffff.gif?text=ADD) ![green](https://placehold.it/55x30/0fa54a/ffffff.gif?text=ADD) ![green](https://placehold.it/55x30/0fa54a/ffffff.gif?text=ADD)| Tracking &nbsp; &nbsp; &nbsp; &nbsp; |
 :----------------------------------------------------------:|:---------:
 ---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff.gif?text=GET)| Tracking &nbsp; &nbsp; &nbsp; &nbsp; |
