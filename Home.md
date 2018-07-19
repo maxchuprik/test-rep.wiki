@@ -1,5 +1,5 @@
 ---
-|![green](https://placehold.it/55x30/0fa54a/ffffff.gif?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff.gif?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff.gif?text=DELETE)| Tracking |
+|![green](https://placehold.it/65x30/0fa54a/ffffff.gif?text=ADD)![green](https://placehold.it/65x30/0f6ab4/ffffff.gif?text=GET)![green](https://placehold.it/65x30/a41e23/ffffff.gif?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
 #### POST метод getTracking
