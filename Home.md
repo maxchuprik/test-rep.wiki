@@ -5,6 +5,14 @@
 #### Метод getTracking
 Параметры: `token` - токен пользователя
 
+POST запрос:
+http://alihelper.net/api/v1.3/getTracking
+```javascript
+{
+    token: "473e09d984cf30def93c39d062589ee3"
+}
+```
+
 Ответ от сервера:
 ```javascript
 {
@@ -27,15 +35,6 @@
     }
 }
 ```
-
-POST запрос:
-http://alihelper.net/api/v1.3/getTracking
-```javascript
-{
-    token: "473e09d984cf30def93c39d062589ee3"
-}
-```
-
 #### Метод addTracking
 Параметры:
 #### Метод removeTracking
