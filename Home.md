@@ -1,5 +1,5 @@
 ---
-|![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| ***__Tracking__*** |
+|![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
 #### Метод getTracking
@@ -12,50 +12,50 @@
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Favorite |
 :----------------------------------------------------------:|:--------:
 
-Метод getFavorite
+#### Метод getFavorite
 
-Метод addFavorite
+#### Метод addFavorite
 
-Метод removeFavorite
+#### Метод removeFavorite
 
 ---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Price History |
 :----------------------------------------------------------:|:-------------:
 
-Метод getPriceHistory
+#### Метод getPriceHistory
 
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Currency |
 :---------------------------------------------------------:|:---------:
 
-Метод saveCurrency
+#### Метод saveCurrency
 
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| PushNotification |
 :---------------------------------------------------------:|:-----------------:
 
-Метод savePushNotification
+#### Метод savePushNotification
 
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| EmailNotification |
 :---------------------------------------------------------:|:------------------:
 
-Метод saveEmailNotification
+#### Метод saveEmailNotification
 
 ---
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------:
 
-Метод singin
+#### Метод singin
 
-Метод signup
+#### Метод signup
 
-Метод vk
+#### Метод vk
 
-Метод od
+#### Метод od
 
-Метод fb
+#### Метод fb
 
-Метод google
+#### Метод google
 
 ---
