@@ -9,7 +9,20 @@
 ```javascript
 {
     status: 200,
-    data: { массив с данными}
+    data: {
+        {
+            active: true
+	    client_id: "5b488320e707680011462bbb"
+	    complete: 0
+	    created: "2018-07-18T10:14:37.344Z"
+	    last_point_date: "2017-12-28T08:16:05.000Z"
+	    last_point_message: "Электронная регистрация почтового отправления"
+	    tracking_id: "RG714964128CN"
+	    user_id: "5b22014628fca800112c9fff"
+	    valid: true
+	    _id: "5b33c0b881eb9ab774c4e3be"
+        }
+    }
 }
 ```
 
