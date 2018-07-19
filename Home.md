@@ -2,7 +2,7 @@
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
-### **Метод getTracking - работает через POST**
+#### Метод getTracking - работает через POST
 Параметры: `token` - токен авторизации пользователя
 
 Пример запроса:<br>
@@ -36,7 +36,7 @@
     }
 }
 ```
-### Метод addTrackingNumber - работает через POST
+#### Метод addTrackingNumber - работает через POST
 Параметры: `token` - токен авторизации пользователя, `id` - трек номер
 
 Пример запроса:<br>
@@ -124,7 +124,7 @@
     }
 }
 ```
-### Метод removeTracking - работает через POST
+#### Метод removeTracking - работает через POST
 Параметры:
 
 ---
