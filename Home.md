@@ -70,42 +70,42 @@
 
 Ошибки и исключения:
 
-##### Трек номер уже добавлен:
+##### Трек номер уже добавлен
 ```javascript
 {
     status: 200,
     exception: 'trackingCount'
 }
 ```
-##### Превышен месячный лимит:
+##### Превышен месячный лимит
 ```javascript
 {
     status: 200,
     exception: 'trackingMonthLimit'
 }
 ```
-##### Превышен дневной лимит:
+##### Превышен дневной лимит
 ```javascript
 {
     status: 200,
     exception: 'trackingDayLimit'
 }
 ```
-##### Не валидный трек код(на стороне track24):
+##### Не валидный трек код (на стороне track24)
 ```javascript
 {
     status: 200,
     exception: 'trackingNotValid'
 }
 ```
-##### Пустой трек код:
+##### Пустой трек код
 ```javascript
 {
     status: 200,
     exception: 'trackingEmpty'
 }
 ```
-##### Неправильный формат(на стороне Ali Helper):
+##### Неправильный формат(на стороне Ali Helper)
 ```javascript
 {
     status: 200,
