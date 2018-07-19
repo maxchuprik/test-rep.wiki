@@ -167,19 +167,19 @@
     status: 200,
     data: [{
         {
-	        base_price: "1296.91",
-	        follow: "20.06.2018",
-	        image: "https://ae01.alicdn.com/kf/HTB1v74yPVXXXXbIXXXXq6xXFXXX4/Tangpin-Bamboo.jpg_50x50.jpg",
-	        item_id: 32797263051,
-	        name: "Tangpin Bamboo чаем чайная доска аксессуары кунг-фу столик поднос с чаем",
-	        notExist: false,
-	        prices: [{
-		        price: 1322.87,
-		        datetime: "2018-03-10T15:37:07.780Z"
-	        },
-	        {...},
-	        {...}],
-	        _id: "5b29eb7e1b14f400106020c1"
+            base_price: "1296.91",
+            follow: "20.06.2018",
+            image: "https://ae01.alicdn.com/kf/HTB1v74yPVXXXXbIXXXXq6xXFXXX4/Tangpin-Bamboo.jpg_50x50.jpg",
+            item_id: 32797263051,
+            name: "Tangpin Bamboo чаем чайная доска аксессуары кунг-фу столик поднос с чаем",
+            notExist: false,
+            prices: [{
+    	        price: 1322.87,
+    	        datetime: "2018-03-10T15:37:07.780Z"
+            },
+            {...},
+            {...}],
+            _id: "5b29eb7e1b14f400106020c1"
         },
         {...},
         {...}
