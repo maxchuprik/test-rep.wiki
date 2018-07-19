@@ -20,16 +20,16 @@
     status: 200,
     data: {
         {
-            active: true
-	    client_id: "5b488320e707680011462bbb"
-	    complete: 0
-	    created: "2018-07-18T10:14:37.344Z"
-	    last_point_date: "2017-12-28T08:16:05.000Z"
-	    last_point_message: "Электронная регистрация почтового отправления"
-	    tracking_id: "RG714964128CN"
-	    user_id: "5b22014628fca800112c9fff"
-	    valid: true
-	    _id: "5b33c0b881eb9ab774c4e3be"
+            active: true,
+            client_id: "5b488320e707680011462bbb",
+            complete: 0,
+            created: "2018-07-18T10:14:37.344Z",
+            last_point_date: "2017-12-28T08:16:05.000Z",
+            last_point_message: "Электронная регистрация почтового отправления",
+            tracking_id: "RG714964128CN",
+            user_id: "5b22014628fca800112c9fff",
+            valid: true,
+            _id: "5b33c0b881eb9ab774c4e3be"
         },
         {...},
         {...}
@@ -45,7 +45,7 @@
 ```javascript
 {
     id: "RG714964128CN",
-    token: "473e09d984cf30def93c39d062589ee3",
+    token: "473e09d984cf30def93c39d062589ee3"
 }
 ```
 
@@ -54,21 +54,21 @@
 {
     status: 200,
     data: {
-        active: true
-	client_id: "5b488320e707680011462bbb"
-	complete: 0
-	created: "2018-07-18T10:14:37.344Z"
-	    last_point_date: "2017-12-28T08:16:05.000Z"
-	    last_point_message: "Электронная регистрация почтового отправления"
-	    tracking_id: "RG714964128CN"
-	    user_id: "5b22014628fca800112c9fff"
-	    valid: true
-	    _id: "5b33c0b881eb9ab774c4e3be"
+        active: true,
+        client_id: "5b488320e707680011462bbb",
+        complete: 0,
+        created: "2018-07-18T10:14:37.344Z",
+        last_point_date: "2017-12-28T08:16:05.000Z",
+        last_point_message: "Электронная регистрация почтового отправления",
+        tracking_id: "RG714964128CN",
+        user_id: "5b22014628fca800112c9fff",
+        valid: true,
+        id: "5b33c0b881eb9ab774c4e3be"
     }
 }
 ```
 
-Ошибки и исключения:
+Исключения:
 
 ##### Трек номер уже добавлен
 ```javascript
@@ -125,8 +125,25 @@
 }
 ```
 #### Метод removeTracking - работает через POST
-Параметры:
+Параметры: `token` - токен авторизации пользователя, `id` - трек номер
 
+Пример запроса:<br>
+##### request: https://alihelper.net/api/v1.3/removeTracking<br>
+##### body:<br>
+```javascript
+{
+    id: "RG714964128CN",
+    token: "473e09d984cf30def93c39d062589ee3",
+}
+```
+
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: "5b33c0b881eb9ab774c4e3be"
+}
+```
 ---
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Favorite |
 :----------------------------------------------------------:|:--------:
