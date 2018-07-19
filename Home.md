@@ -5,7 +5,9 @@
 #### Метод getTracking
 Параметры: `id` - id товара на aliexpress, `currency` - валюта
 ```javascript
-{ "some": "json" }
+{
+    "some": "json" 
+}
 ```
 
 #### Метод addTracking
