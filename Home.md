@@ -19,17 +19,10 @@
 ---
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------------:
-
-|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| singin |
-:----------------------------------------------------------:|:------------:
-|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| signup |
-:----------------------------------------------------------:|:------------:
-|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| vk |
-:----------------------------------------------------------:|:--------:
-|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| od |
-:----------------------------------------------------------:|:--------:
-|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| fb |
-:----------------------------------------------------------:|:--------:
-|![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| google |
-:----------------------------------------------------------:|:------------:
+singin |
+| signup |
+| vk |
+| od |
+| fb |
+| google |
 ---
