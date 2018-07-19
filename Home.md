@@ -5,8 +5,9 @@
 #### Метод getTracking - работает через POST
 Параметры: `token` - токен авторизации пользователя
 
-Пример запроса:
-https://alihelper.net/api/v1.3/getTracking
+Пример запроса:<br>
+url: https://alihelper.net/api/v1.3/getTracking<br>
+body:<br>
 ```javascript
 {
     token: "473e09d984cf30def93c39d062589ee3"
