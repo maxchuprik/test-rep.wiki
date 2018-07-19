@@ -74,7 +74,9 @@
 ```javascript
 {
     status: 200,
-    exception: 'trackingCount'
+    data: { 
+        exception: 'trackingCount'
+    }
 }
 ```
 ##### Превышен месячный лимит
