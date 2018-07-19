@@ -6,7 +6,7 @@
 Параметры: `token` - токен авторизации пользователя
 
 Пример запроса:<br>
-url: https://alihelper.net/api/v1.3/getTracking<br>
+URL: https://alihelper.net/api/v1.3/getTracking<br>
 body:<br>
 ```javascript
 {
