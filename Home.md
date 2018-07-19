@@ -83,35 +83,45 @@
 ```javascript
 {
     status: 200,
-    exception: 'trackingMonthLimit'
+    data: { 
+        exception: 'trackingMonthLimit'
+    }
 }
 ```
 ##### Превышен дневной лимит
 ```javascript
 {
     status: 200,
-    exception: 'trackingDayLimit'
+    data: { 
+        exception: 'trackingDayLimit'
+    }
 }
 ```
 ##### Не валидный трек код (на стороне track24)
 ```javascript
 {
     status: 200,
-    exception: 'trackingNotValid'
+    data: { 
+        exception: 'trackingNotValid'
+    }
 }
 ```
 ##### Пустой трек код
 ```javascript
 {
     status: 200,
-    exception: 'trackingEmpty'
+    data: { 
+        exception: 'trackingEmpty'
+    }
 }
 ```
 ##### Неправильный формат(на стороне Ali Helper)
 ```javascript
 {
     status: 200,
-    exception: 'notRegexp'
+    data: { 
+        exception: 'notRegexp'
+    }
 }
 ```
 #### Метод removeTracking - работает через POST
