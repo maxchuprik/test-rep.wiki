@@ -6,7 +6,7 @@
 Параметры: `token` - токен авторизации пользователя
 
 Пример запроса:<br>
-##### Request url: https://alihelper.net/api/v1.3/getTracking<br>
+##### Reques: https://alihelper.net/api/v1.3/getTracking<br>
 ##### body:<br>
 ```javascript
 {
@@ -36,11 +36,11 @@
     }
 }
 ```
-#### Метод addTrackingNumber - работает через POST
+#### Метод addTracking - работает через POST
 Параметры: `token` - токен авторизации пользователя, `id` - трек номер
 
 Пример запроса:<br>
-##### request url: https://alihelper.net/api/v1.3/addTrackingNumber<br>
+##### request: https://alihelper.net/api/v1.3/addTracking<br>
 ##### body:<br>
 ```javascript
 {
