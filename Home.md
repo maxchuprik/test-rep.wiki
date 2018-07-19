@@ -2,10 +2,10 @@
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
-#### Метод getTracking
+#### Метод getTracking - работает через POST
 Параметры: `token` - токен авторизации пользователя
 
-POST запрос:
+Пример запроса:
 https://alihelper.net/api/v1.3/getTracking
 ```javascript
 {
@@ -35,9 +35,9 @@ https://alihelper.net/api/v1.3/getTracking
     }
 }
 ```
-#### Метод addTracking
+#### Метод addTracking - работает через POST
 Параметры:
-#### Метод removeTracking
+#### Метод removeTracking - работает через POST
 Параметры:
 
 ---
