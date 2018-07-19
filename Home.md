@@ -4,9 +4,13 @@
 
 #### Метод getTracking
 Параметры: `id` - id товара на aliexpress, `currency` - валюта
+Ответ от сервера:
 ```javascript
 {
-    "some": "json" 
+	result: {
+		status: 200,
+		data: { массив с данными }
+	}
 }
 ```
 
