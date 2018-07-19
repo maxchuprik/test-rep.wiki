@@ -150,6 +150,8 @@
 
 #### Метод getFavorite
 Параметры:
+* `token` - токен авторизации пользователя
+* `currency` - текущая валюта пользователя
 
 Пример запроса:<br>
 ##### Reques: https://alihelper.net/api/v1.3/getFavorite<br>
