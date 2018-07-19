@@ -19,10 +19,10 @@
 ---
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------------:
-singin |
-| signup |
-| vk |
-| od |
-| fb |
-| google |
+singin
+signup
+vk
+od
+fb
+google
 ---
