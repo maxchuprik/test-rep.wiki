@@ -19,34 +19,43 @@
 Метод removeFavorite
 
 ---
-|![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| PriceHistory |
+|![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Price History |
 :----------------------------------------------------------:|:-------------:
 
+Метод getPriceHistory
 
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Currency |
 :---------------------------------------------------------:|:---------:
 
+Метод saveCurrency
 
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| PushNotification |
 :---------------------------------------------------------:|:-----------------:
 
+Метод savePushNotification
 
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| EmailNotification |
 :---------------------------------------------------------:|:------------------:
 
+Метод saveEmailNotification
 
 ---
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------:
 
-singin
-signup
-vk
-od
-fb
-google
+Метод singin
+
+Метод signup
+
+Метод vk
+
+Метод od
+
+Метод fb
+
+Метод google
 
 ---
