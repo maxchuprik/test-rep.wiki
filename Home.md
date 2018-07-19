@@ -188,13 +188,24 @@
 ```
 #### Метод addFavorite
 Параметры:
+* `token` - токен авторизации пользователя
+* `id` - id товара магазина aliexpress
+* `item_name` - наименование товара
+* `currency` - текущая валюта
+* `img` - картинка товара
 
 Пример запроса:<br>
 ##### Reques: https://alihelper.net/api/v1.3/addFavorite<br>
 ##### body:<br>
 ```javascript
 {
-
+    base_currency: "USD",
+    base_price: 22.11,
+    currency: "RUB",
+    id: "32819150109",
+    img: "https://ae01.alicdn.com/kf/HTB1XixJSXXXXXbrXpXXq6xXFXXXY/Bamboo.jpg_50x50.jpg",
+    item_name: "Керамика Bamboo Чай поддон дренаж воды хранения кунг-фу Чай набор номера доска стол китайский Чай Кубка церемонии инструменты Чай комплект",
+    token: "70562cc00e7a61fe9334c920f7d31fa1"
 }
 ```
 
@@ -203,7 +214,19 @@
 {
     status: 200,
     data: {
-
+        base_price: "1435.17",
+        follow: "19.07.2018",
+        image: "https://ae01.alicdn.com/kf/HTB1XixJSXXXXXbrXpXXq6xXFXXXY/Bamboo.jpg_50x50.jpg",
+        item_id: 32819150109,
+        name: "Керамика Bamboo Чай поддон дренаж воды хранения кунг-фу Чай набор номера доска стол китайский Чай Кубка церемонии инструменты Чай комплект",
+        notExist: false,
+        prices: [{
+            price: 1509.81,
+            datetime: "2018-03-24T15:46:40.333Z"
+        },
+        {...},
+        {...}],
+        _id: "5b50749aa6dffd001b8b21ee"
     }
 }
 ```
