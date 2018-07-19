@@ -149,11 +149,68 @@
 :----------------------------------------------------------:|:--------:
 
 #### Метод getFavorite
+Параметры:
 
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/getFavorite<br>
+##### body:<br>
+```javascript
+{
+
+}
+```
+
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: {
+
+    }
+}
+```
 #### Метод addFavorite
+Параметры:
 
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/addFavorite<br>
+##### body:<br>
+```javascript
+{
+
+}
+```
+
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: {
+
+    }
+}
+```
 #### Метод removeFavorite
+Параметры:
 
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/removeFavorite<br>
+##### body:<br>
+```javascript
+{
+
+}
+```
+
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: {
+
+    }
+}
+```
 ---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Price History |
 :----------------------------------------------------------:|:-------------:
