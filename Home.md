@@ -1,3 +1,4 @@
+---
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
@@ -255,13 +256,15 @@
 
 #### Метод removeFavorite
 Параметры:
-
+* `token` - токен авторизации пользователя
+* `id` - id товара магазина aliexpress
 Пример запроса:<br>
 ##### Reques: https://alihelper.net/api/v1.3/removeFavorite<br>
 ##### body:<br>
 ```javascript
 {
-
+    token: "70562cc00e7a61fe9334c920f7d31fa1",
+    id: "5b4f16ce346ccf001191e078"
 }
 ```
 
@@ -269,9 +272,7 @@
 ```javascript
 {
     status: 200,
-    data: {
-
-    }
+    data: "5b4f16ce346ccf001191e078"
 }
 ```
 ---
