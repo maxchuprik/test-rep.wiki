@@ -432,6 +432,31 @@
 }
 ```
 ---
+|![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Language |
+:---------------------------------------------------------:|:----------:
+
+#### Метод saveEmailNotification
+Параметры:
+* `token` - токен авторизации пользователя
+* `language` - язык интерфейса расширения
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/saveLanguage<br>
+##### body:<br>
+```javascript
+{
+    token: "21902f1aa7b02b38f3c7eb8e24255f73",
+    language: "en"
+}
+```
+
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: "en"
+}
+```
+---
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------:
 
