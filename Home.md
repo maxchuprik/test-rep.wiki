@@ -127,7 +127,7 @@
     }
 }
 ```
-#### Метод removeTracking - работает через POST
+#### POST метод removeTracking
 Параметры:
 * `token` - токен авторизации пользователя,
 * `id` - трек номер
@@ -153,7 +153,7 @@
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Favorite |
 :----------------------------------------------------------:|:--------:
 
-#### Метод getFavorite
+#### POST метод getFavorite
 Параметры:
 * `token` - токен авторизации пользователя
 * `currency` - текущая валюта пользователя
@@ -193,7 +193,7 @@
     }]
 }
 ```
-#### Метод addFavorite
+#### POST метод addFavorite
 Параметры:
 * `base_currency` - валюта товара
 * `base_price` - текущая цена на товар
@@ -254,7 +254,7 @@
 }
 ```
 
-#### Метод removeFavorite
+#### POST метод removeFavorite
 Параметры:
 * `token` - токен авторизации пользователя
 * `id` - id товара магазина aliexpress
@@ -275,12 +275,56 @@
     data: "5b4f16ce346ccf001191e078"
 }
 ```
+
+Исключения:
+##### Товар уже удален
+```javascript
+{
+    status: 200,
+    data: {
+        exception: 'favoriteAlreadyRemove'
+    }
+}
+```
 ---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Price History |
 :----------------------------------------------------------:|:-------------:
 
-#### Метод getPriceHistory
+#### POST метод getPriceHistory
+Параметры:
+* `id` - id товара магазина aliexpress
+* `token` - токен авторизации пользователя
+* `currency` - текущая валюта пользователя
+* `rate` -  курс валюты
+* `basePrice` - текущая цена товара
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/getPriceHistory<br>
+##### body:<br>
+```javascript
+{
+    id: "32819150109",
+    currency: "RUB",
+    rate: "64.9101",
+    token: "",
+    basePrice: 22.11
+}
+```
 
+Ответ от сервера:
+```javascript
+{
+{
+    "status": 200,
+    "prices": [{
+        "price": 1490.99,
+	        "datetime": "2018-04-24T03:30:35.886Z"
+        },
+		{...},
+		{...}]
+	}
+}
+}
+```
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Currency |
 :---------------------------------------------------------:|:---------:
