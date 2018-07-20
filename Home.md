@@ -387,7 +387,8 @@
 
 #### Метод savePushNotification
 Параметры:
-* 
+* `token` - токен авторизации пользователя
+* `state` - флаг для включения и отключения
 Пример запроса:<br>
 ##### Reques: https://alihelper.net/api/v1.3/savePushNotification<br>
 ##### body:<br>
@@ -411,7 +412,8 @@
 
 #### Метод saveEmailNotification
 Параметры:
-* 
+* `token` - токен авторизации пользователя
+* `state` - флаг для включения и отключения
 Пример запроса:<br>
 ##### Reques: https://alihelper.net/api/v1.3/savePushNotification<br>
 ##### body:<br>
