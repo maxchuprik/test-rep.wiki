@@ -286,6 +286,39 @@
     }
 }
 ```
+
+#### POST метод getFavoriteExtended
+Параметры:
+* `token` - токен авторизации пользователя
+* `id` - id товара магазина aliexpress
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/getFavoriteExtended<br>
+##### body:<br>
+```javascript
+{
+    token: "70562cc00e7a61fe9334c920f7d31fa1",
+    id: "5b4f16ce346ccf001191e078"
+}
+```
+
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: "5b4f16ce346ccf001191e078"
+}
+```
+
+Исключения:
+##### Товар уже удален
+```javascript
+{
+    status: 200,
+    data: {
+        exception: 'favoriteAlreadyRemove'
+    }
+}
+```
 ---
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Price History |
 :----------------------------------------------------------:|:-------------:
@@ -313,9 +346,8 @@
 Ответ от сервера:
 ```javascript
 {
-{
-    "status": 200,
-    "prices": [{
+    status: 200,
+    data: [{
         "price": 1490.99,
 	        "datetime": "2018-04-24T03:30:35.886Z"
         },
@@ -323,26 +355,80 @@
 		{...}]
 	}
 }
-}
 ```
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Currency |
 :---------------------------------------------------------:|:---------:
 
 #### Метод saveCurrency
+Параметры:
+* `token` - токен авторизации пользователя
+* `currency` - текущая валюта пользователя
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/saveCurrency<br>
+##### body:<br>
+```javascript
+{
+    token: "f9fe2bff1e11188730403de91619785a",
+    currency: "RUB"
+}
+```
 
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: "RUB"
+}
+```
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| PushNotification |
 :---------------------------------------------------------:|:-----------------:
 
 #### Метод savePushNotification
+Параметры:
+* 
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/savePushNotification<br>
+##### body:<br>
+```javascript
+{
+    token: "21902f1aa7b02b38f3c7eb8e24255f73",
+    state: false
+}
+```
 
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: false
+}
+```
 ---
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| EmailNotification |
 :---------------------------------------------------------:|:------------------:
 
 #### Метод saveEmailNotification
+Параметры:
+* 
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/savePushNotification<br>
+##### body:<br>
+```javascript
+{
+    token: "21902f1aa7b02b38f3c7eb8e24255f73",
+    state: false
+}
+```
 
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: false
+}
+```
 ---
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------:
