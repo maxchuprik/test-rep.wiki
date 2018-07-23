@@ -2,7 +2,7 @@
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Tracking |
 :----------------------------------------------------------:|:---------:
 
-#### POST метод getTracking
+#### POST метод - getTracking
 Параметры:
 * `token` - токен авторизации пользователя
 
@@ -37,7 +37,7 @@
     }]
 }
 ```
-#### POST метод addTracking
+#### POST метод - addTracking
 Параметры: 
 * `token` - токен авторизации пользователя,
 * `id` - трек номер
@@ -127,7 +127,7 @@
     }
 }
 ```
-#### POST метод removeTracking
+#### POST метод - removeTracking
 Параметры:
 * `token` - токен авторизации пользователя,
 * `id` - трек номер
@@ -153,7 +153,7 @@
 |![green](https://placehold.it/55x30/0fa54a/ffffff?text=ADD)![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)![green](https://placehold.it/55x30/a41e23/ffffff?text=DELETE)| Favorite |
 :----------------------------------------------------------:|:--------:
 
-#### POST метод getFavorite
+#### POST метод - getFavorite
 Параметры:
 * `token` - токен авторизации пользователя
 * `currency` - текущая валюта пользователя
@@ -193,7 +193,7 @@
     }]
 }
 ```
-#### POST метод addFavorite
+#### POST метод - addFavorite
 Параметры:
 * `base_currency` - валюта товара
 * `base_price` - текущая цена на товар
@@ -254,7 +254,7 @@
 }
 ```
 
-#### POST метод removeFavorite
+#### POST метод - removeFavorite
 Параметры:
 * `token` - токен авторизации пользователя
 * `id` - id товара магазина aliexpress
@@ -287,7 +287,7 @@
 }
 ```
 
-#### POST метод getFavoriteExtended
+#### POST метод - getFavoriteExtended
 Параметры:
 * `hash` - id товара в базе favorites
 * `currency` - тип валюты
@@ -374,7 +374,7 @@
 |![green](https://placehold.it/55x30/0f6ab4/ffffff?text=GET)| Price History |
 :----------------------------------------------------------:|:-------------:
 
-#### POST метод getPriceHistory
+#### POST метод - getPriceHistory
 Параметры:
 * `id` - id товара магазина aliexpress
 * `token` - токен авторизации пользователя
@@ -411,7 +411,7 @@
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Currency |
 :---------------------------------------------------------:|:---------:
 
-#### Метод saveCurrency
+#### POST метод - saveCurrency
 Параметры:
 * `token` - токен авторизации пользователя
 * `currency` - текущая валюта пользователя
@@ -436,7 +436,7 @@
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| PushNotification |
 :---------------------------------------------------------:|:-----------------:
 
-#### Метод savePushNotification
+#### POST метод - savePushNotification
 Параметры:
 * `token` - токен авторизации пользователя
 * `state` - флаг для включения и отключения
@@ -461,7 +461,7 @@
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| EmailNotification |
 :---------------------------------------------------------:|:------------------:
 
-#### Метод saveEmailNotification
+#### POST метод - saveEmailNotification
 Параметры:
 * `token` - токен авторизации пользователя
 * `state` - флаг для включения и отключения
@@ -486,7 +486,7 @@
 |![green](https://placehold.it/40x30/c6852b/ffffff?text=PUT)| Language |
 :---------------------------------------------------------:|:----------:
 
-#### Метод saveEmailNotification
+#### POST метод - saveEmailNotification
 Параметры:
 * `token` - токен авторизации пользователя
 * `language` - язык интерфейса расширения
@@ -511,7 +511,7 @@
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------:
 
-#### Метод signin
+#### POST метод - signin
 Параметры:
 * `email` - адрес электронный почты пользователя
 * `password` - пароль пользователя
@@ -588,7 +588,7 @@
     }
 }
 ```
-#### Метод signup
+#### POST метод - signup
 Параметры:
 * `email` - адрес электронный почты пользователя
 * `password` - пароль пользователя
@@ -664,7 +664,7 @@
     }
 }
 ```
-#### Метод logout
+#### POST метод - logout
 * `token` - токен авторизации пользователя
 Пример запроса:<br>
 ##### Reques: https://alihelper.net/api/v1.3/logout<br>
