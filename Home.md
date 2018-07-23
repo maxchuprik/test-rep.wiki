@@ -511,16 +511,175 @@
 |![green](https://placehold.it/40x30/0fa54a/ffffff?text=POST)| auth |
 :----------------------------------------------------------:|:------:
 
-#### Метод singin
+#### Метод signin
+Параметры:
+* `email` - адрес электронный почты пользователя
+* `password` - пароль пользователя
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/signin<br>
+##### body:<br>
+```javascript
+{
+    email: "maximchuprik@gmail.com",
+    password: "123"
+}
+```
 
+Ответ от сервера:
+```javascript
+{
+    status:200,
+    data: {
+        auth: "success",
+        user: {
+            token: "83bb31cce7a5d9ed0e680109663b7175",
+            name: "maximchuprik@gmail.com",
+            currency: "RUB",
+            language: "en",
+            email: "maximchuprik@gmail.com",
+            pushDelivery: true,
+            emailPushDelivery: true,
+            emailPushPrice: true,
+            pushPrice: true,
+            pushNotification: true,
+            emailNotification: true
+        }
+    }
+}
+```
+
+Исключения:
+
+##### Пользователь не найден
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signinUserNotFound'
+    }
+}
+```
+##### Неверный пароль 
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signupEmptyEmail',
+        password: 'signupEmptyPassword'
+    }
+}
+```
+##### Пустые поля
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signinEmptyEmail',
+        password: 'signinEmptyPassword'
+    }
+}
+```
+##### Неверный формат email
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signinEmailFormat'
+    }
+}
+```
 #### Метод signup
+Параметры:
+* `email` - адрес электронный почты пользователя
+* `password` - пароль пользователя
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/signup<br>
+##### body:<br>
+```javascript
+{
+    email: "123@test.ru",
+    password: "123"
+}
+```
 
-#### Метод vk
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: {
+        auth: "success",
+        user: {
+            token: "0e44f5033df38f4a684532a05b859102",
+            currency: "123@test.ru",
+            language: "",
+            email: "123@test.ru",
+            pushDelivery: true,
+            emailPushDelivery: true,
+            emailPushPrice: true,
+            pushPrice: true,
+            pushNotification: true,
+            emailNotification: true
+        }
+    }
+}
+```
 
-#### Метод od
+Исключения:
 
-#### Метод fb
+##### Пользователь не найден
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signinUserNotFound'
+    }
+}
+```
+##### Неверный пароль 
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signupEmptyEmail',
+        password: 'signupEmptyPassword'
+    }
+}
+```
+##### Пустые поля
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signinEmptyEmail',
+        password: 'signinEmptyPassword'
+    }
+}
+```
+##### Неверный формат email
+```javascript
+{
+    status: 400,
+    error: {
+        login: 'signinEmailFormat'
+    }
+}
+```
+#### Метод logout
+* `token` - токен авторизации пользователя
+Пример запроса:<br>
+##### Reques: https://alihelper.net/api/v1.3/logout<br>
+##### body:<br>
+```javascript
+{
+    token: "0e44f5033df38f4a684532a05b859102
+}
+```
 
-#### Метод google
-
+Ответ от сервера:
+```javascript
+{
+    status: 200,
+    data: "success"
+}
+```
 ---
