@@ -671,7 +671,7 @@
 ##### body:<br>
 ```javascript
 {
-    token: "0e44f5033df38f4a684532a05b859102
+    token: "0e44f5033df38f4a684532a05b859102"
 }
 ```
 
